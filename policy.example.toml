@@ -1,0 +1,17 @@
+# House rules for openhab-mcp-suite. Copy to ~/.openhab-mcp-suite/policy.toml
+# Patterns may contain * and ?. A typo in a key stops the server instead of being ignored.
+
+# Changing these always needs a human
+protected_items = ["Heizung_Notaus", "Pool_*"]
+
+# These items do not exist for the AI
+hidden_items = ["*_Code", "Anwesenheit_*"]
+
+# Semantic tags that make a device protected (this list replaces the default)
+protected_tags = ["Lock", "LockState", "GarageDoor", "Gate", "AlarmSystem", "AlarmDevice", "Siren"]
+
+# Tools that are never offered
+denied_tools = ["uninstall_addon"]
+
+# Ask before every new or changed rule
+approve_every_rule = false

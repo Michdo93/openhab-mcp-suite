@@ -1,0 +1,19 @@
+[Unit]
+Description=openHAB MCP server
+After=network-online.target openhab.service
+Wants=network-online.target
+
+[Service]
+User=ohmcp
+StateDirectory=openhab-mcp-suite
+Environment=OHMCP_STATE_DIR=/var/lib/openhab-mcp-suite
+EnvironmentFile=/etc/openhab-mcp-suite.env
+ExecStart=/opt/openhab-mcp-suite/bin/ohmcp serve --http --host 0.0.0.0 --port 8765 --allowed-host homeserver.local:8765
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
