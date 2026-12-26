@@ -36,10 +36,10 @@ Homepage = "https://github.com/Michdo93/openhab-mcp-suite"
 Funding = "https://buymeacoffee.com/Michdo93"
 
 [tool.setuptools]
-packages = ["openhab_mcp_suite", "openhab_mcp_suite.tools"]
+packages = ["openhab_mcp_suite", "openhab_mcp_suite.guides", "openhab_mcp_suite.tools"]
 
 [tool.setuptools.package-data]
-openhab_mcp_suite = ["guides/*.md"]
+"openhab_mcp_suite.guides" = ["*.md"]
 
 [tool.setuptools.dynamic]
 version = { attr = "openhab_mcp_suite.__version__" }

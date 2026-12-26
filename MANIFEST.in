@@ -1,0 +1,3 @@
+include policy.example.toml
+include tests/conftest.py
+recursive-include deploy *

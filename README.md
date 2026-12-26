@@ -31,6 +31,13 @@ export OPENHAB_TOKEN=oh.mcp.xxxxxxxx    # Main UI > profile > API tokens; admin 
 ohmcp check
 ```
 
+In Windows PowerShell, set the variables like this instead:
+
+```powershell
+$env:OPENHAB_URL = "http://localhost:8080"
+$env:OPENHAB_TOKEN = "oh.mcp.xxxxxxxx"
+```
+
 **Claude Desktop** (`claude_desktop_config.json`):
 
 ```json
